@@ -1,0 +1,252 @@
+/*Geral*/
+
+ * {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia;
+}
+
+body{
+   background-color: #C1C1C1; 
+}
+
+ul{
+    list-style: none;
+}
+
+ a {
+    text-decoration: none;
+    color: #000000;
+ }
+
+
+ #navbar{
+    padding: 1.5rem 2.5rem;
+    border-bottom: 2px solid #A8A8A8;
+ }
+
+ .navbar-inner{
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+ }
+
+ #navbar-links{
+    display: flex;
+    gap: 1rem;
+ }
+
+ #container {
+    display: flex;
+    max-width: 1200px;
+    padding: 2rem 2.5rem;
+    gap: 3rem;
+    margin: 0 auto;
+ }
+  #posts-container{
+    flex: 3 1 0;
+  }
+  
+  .post{
+    margin-bottom: 2.5rem;
+  }
+
+  .post img{
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .title, .describle,
+  .author {
+    margin-bottom: 1rem;
+  }
+
+  .title{
+    font-size: 2rem;
+  }
+
+  #sidbar{
+    flex: 1 1 0;
+  }
+
+  #seach-bar, #categories, #tags{
+    padding: 1.2rem;
+    border: 2px solid #A8A8A8;
+    margin-bottom: 17px;
+  }
+
+    #seach-bar h4, #categories h4, #tags h4{
+        margin-bottom: 2rem;
+        font-size: 1.6rem;
+    }
+
+    #seach-bar form{
+        display: flex;
+        gap: 1px;
+    }
+
+    #seach-bar input{
+        padding: 0.5rem 1rem;
+        
+    }
+
+    #seach-bar input[type="submit"] {
+    cursor: pointer;
+    background-color: #333;
+    color: #c743a4;
+    border-radius: 4px;
+    border-color: #c743a4;
+    height: 34px;
+    }
+
+    #categories li{
+        margin-bottom: 1rem;
+        cursor: pointer;
+        color: #000000;
+        transition: 0.5s;
+    }
+
+    #categories li:hover{
+        color:  #ce51af;
+    }
+
+    #tags-container{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    #tags-container a {
+        padding: 0.5rem 0.7rem;
+        border-radius: 0.3rem;
+        border: 2px solid #000000 ;
+        transition: 0.5s;
+    
+    }
+
+    #tags-container a:hover{
+        border-color: #ce51af ;
+    }
+
+    footer{
+        border-top: 2px solid #A8A8A8;
+        padding: 1rem;
+        text-align: center;
+    }
+
+    footer h2, p {
+        margin-bottom: 1rem;
+    }
+
+    .toggle-checkbox {
+            display: none;
+        }
+        
+        .describle {
+            position: relative;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+            max-height: 120px; /* altura colapsada - ajustada para seu design */
+        }
+        
+        /* Gradiente indicando mais texto - usando a cor do seu background */
+        .describle::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 40px;
+            background: linear-gradient(transparent, #C1C1C1);
+            pointer-events: none;
+            opacity: 1;
+            transition: opacity 0.3s ease;
+        }
+        
+        /* Estilo do botão - mantendo harmonia com seu design */
+        .btn-toggle {
+            display: inline-block;
+            color: #ce51af;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border: 2px solid #ce51af;
+            border-radius: 0.3rem;
+            transition: all 0.5s ease;
+            cursor: pointer;
+            user-select: none;
+            background: transparent;
+        }
+        
+        .btn-toggle:hover {
+            background: #ce51af;
+            color: white;
+        }
+        
+        /* Ícone do botão */
+        .btn-toggle::after {
+            content: ' ▼';
+            font-size: 12px;
+            margin-left: 5px;
+        }
+        
+        /* Estados quando expandido */
+        .toggle-checkbox:checked + .describle {
+            max-height: 1000px;
+        }
+        
+        .toggle-checkbox:checked + .describle::after {
+            opacity: 0;
+        }
+        
+        .toggle-checkbox:checked ~ .btn-toggle::after {
+            content: ' ▲';
+        }
+        
+        /* Texto do botão muda */
+        .btn-toggle .texto-colapsar {
+            display: none;
+        }
+        
+        .toggle-checkbox:checked ~ .btn-toggle .texto-expandir {
+            display: none;
+        }
+        
+        .toggle-checkbox:checked ~ .btn-toggle .texto-colapsar {
+            display: inline;
+        }
+
+    @media (max-width: 450px) {
+
+      .container {
+         flex-wrap: wrap;
+     }
+    }
+
+    @media (max-width: 768px) {
+            .describle {
+                max-height: 100px;
+            }
+        }
+        
+        @media (max-width: 450px) {
+            .describle {
+                max-height: 80px;
+            }
+            
+            #container {
+                flex-direction: column;
+                gap: 2rem;
+            }
+            
+            .title {
+                font-size: 1.5rem;
+            }
+        }
+
+
+
+
+ 

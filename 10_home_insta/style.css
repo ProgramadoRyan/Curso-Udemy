@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica;
+}
+
+body {
+    background-color: #000000;
+}
+
+#main-container{
+    display: flex;
+    margin-top: 30px;
+}
+
+#banner-container,
+#form-container{
+    flex: 1 1 0;
+    width: 50%;
+}
+
+#banner-container{
+    text-align: right;
+}
+
+#banner-container img {
+    width: 100%;
+    height: 472px;
+    margin-top: 71px;
+    max-width: 538px;
+}
+
+#form-container{
+    text-align: center;
+}
+
+#form-box {
+    background-color: transparent;
+    width: 350px;
+    margin: 40px 88px;
+}
+
+#logo-inst {
+    width: 182px;
+    height: 55px;
+    margin: 34px auto 29px;
+}
+
+#login-form{
+    margin-top: 20px;
+}
+
+#login-form input{
+    display: block;
+    font-size: 12px;
+    padding: 12px 9px;
+    background-color: rgb(18, 18, 18);
+    color: rgb(245, 245, 245);
+    border: 1px solid #3b3b3b;
+    border-radius: 3px;
+    width: 268px;
+    margin: 5px auto;
+}
+
+#login-form input[type="submit"] {
+    background-color: #3441af;
+    color: #b0b0b2;
+    margin-top: 15px;
+    border-radius: 7px;
+    height: 33px;
+    padding: 0;
+    font-weight: bold
+}
+
+.separator{
+    position: relative;
+}
+
+.line{
+    border-top: 1px solid rgb(168, 168, 168);
+    width: 268px;
+    margin:25px auto 35px;
+}
+
+.separator span {
+    position: absolute;
+    text-transform: uppercase;
+    color: rgb(168, 168, 168);
+    background-color: #000000;
+    top: -6px;
+    width: 46px;
+    margin-left: -20px;
+    font-size: 12px;
+}
+
+#faceboock-login{
+    margin-bottom: 25px;
+}
+
+#facebook-login a{
+    text-decoration: none;
+    color:rgb(0, 149, 246);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#facebook-login img {
+    width: 26px;
+    height: 24px;
+    margin: 7px;
+}
+
+#facebook-login span {
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+
+#forgot-pass {
+    display: flex;
+    margin-top: 12px;
+    flex-direction: column-reverse;
+}
+
+#forgot-pass a {
+    margin-left: 13px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #fafafa;
+}
+
+#register-container {
+    background-color: #000000;
+    color: rgb(110, 117, 176);
+    width: 350px;
+    margin: -15px 0 47px 92px;
+    padding: 25px;
+}
+
+#register-container p{
+    font-size: 14px;
+    color: #fafafa;
+}
+
+#register-container a{
+    color: rgb(112, 141, 255);
+}
+
+/* FOOTER */
+footer {
+  text-align: left;
+  width: 1000px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+footer #footer-links {
+  display: flex;
+  list-style: none;
+}
+
+#footer-links li {
+  margin-right: 9px;
+}
+
+#footer-links a,
+#copyright {
+  text-decoration: none;
+  color: #a5a5a5;
+  font-size: 12px;
+}
+
+#copyright {
+  margin-top: 10px;
+}
+
+@media (max-width: 937px) {
+
+    #banner-container{
+        display: none;
+    }
+
+    #main-container,
+    #form-box{
+        margin-top: 24px;
+    }
+
+    #form-container,
+    #form-box, #register-container{
+       width: 81%;
+       margin-bottom: 22px;
+    }
+
+    #facebook-login span{
+        margin: 2px 5px 2px -2px;
+    }
+
+    #logo-inst {
+       width: 182px;
+       height: 63px;
+       margin: 37px 0 17px -10px;
+  }
+
+    #forgot-pass a {
+       margin: -4px 1px 14px 7px;
+  }
+
+  #register-container p {
+       font-size: 14px;
+       color: #fafafa;
+       margin: 24px 0 21px -4px;
+}
+    footer{
+        width: 90%;
+    }
+
+    #footer-links{
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px 0px 21px 6px;
+    }
+
+    #copyright {
+        margin-top: -7px;
+}
+
+}
+
+@media (max-width: 520px) {
+
+    #banner-container{
+        display: none;
+    }
+
+    #main-container,
+    #form-box{
+        margin-top: 0;
+    }
+    
+    #form-container,
+    #form-box, #register-container{
+       width: 65%;
+       margin-bottom: 13px;
+
+    }
+
+    #facebook-login span{
+        margin-right: 11px;
+    }
+
+    #forgot-pass a{
+        font-size: 13px;
+        margin-left: 7px;
+    }
+
+    #register-container p{
+        font-size: 13px;
+        margin-left: -1px;
+    }
+
+    footer{
+        width: 90%;
+    }
+
+    #footer-links{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #footer-links a{
+        padding: 2px 2px 0 2px;
+    } 
+
+}
